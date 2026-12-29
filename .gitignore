@@ -1,3 +1,4 @@
 *.gma
 **/
 .git/
+releases.json
