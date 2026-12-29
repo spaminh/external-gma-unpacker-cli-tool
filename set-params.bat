@@ -1,0 +1,2 @@
+SET REPO=%1
+SET TAG=%2
