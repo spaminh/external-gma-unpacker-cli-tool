@@ -15,5 +15,5 @@ Set-Location $folder
 
 foreach ($asset in $assetList) {
      Write-Output downloading $asset.name...
-     curl.exe -L $asset.browser_download_url 
+     curl.exe -L $asset.browser_download_url -o $asset.name
 }
