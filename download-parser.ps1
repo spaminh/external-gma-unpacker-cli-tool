@@ -15,5 +15,8 @@ Set-Location $folder
 
 foreach ($asset in $assetList) {
      Write-Output downloading $asset.name...
-     curl.exe -L $asset.browser_download_url -o $asset.name
+     
+   if (-not (Test-Path $asset.name -PathType Leaf)) {
+      curl.exe -L $asset.browser_download_url -o $asset.name
+   }
 }
